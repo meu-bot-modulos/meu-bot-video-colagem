@@ -11,7 +11,7 @@ Módulo `video-colagem`, página **Estúdio de colagem** em `127.0.0.1:8881`. An
 ## Instalar colando o link
 
 1. No meu-bot, abra **Módulos › Meus módulos › Importar pelo link**.
-2. Cole `https://github.com/diegofornalha/meu-bot-video-colagem`.
+2. Cole `https://github.com/meu-bot-modulos/meu-bot-video-colagem`.
 3. Confira a prévia (nome, descrição, requisitos, porta 8881, versão e commit) e clique em **Instalar**.
 4. Abra o **Estúdio de colagem** e escreva que história o vídeo deve contar.
 
@@ -26,7 +26,7 @@ tipos de letra e os mapas (cerca de 8 MB, conferidos por sha256) e monta um Pyth
 ## Rodar pelo terminal
 
 ```sh
-git clone https://github.com/diegofornalha/meu-bot-video-colagem
+git clone https://github.com/meu-bot-modulos/meu-bot-video-colagem
 cd meu-bot-video-colagem
 sh modulo-colagem/instalar.sh          # sobe o Estúdio em http://127.0.0.1:8881
 sh modulo-colagem/testar.sh            # termina em teste=ok
