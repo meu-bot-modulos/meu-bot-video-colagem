@@ -1,5 +1,7 @@
 # meu-bot-video-colagem
 
+[![MBP 1](https://img.shields.io/badge/MBP-1-2f6feb)](https://github.com/meu-bot-modulos/meu-bot-protocol)
+
 O **Vídeo de colagem** do [meu-bot](https://github.com/diegofornalha/meu-bot): uma história real contada em cima de um
 mapa, de 25 a 60 segundos, com narração. O mapa é gravado em papel, a câmera voa entre os lugares de verdade, e
 recortes, tinta amarela e letras de recorte caem na palavra em que são ditos. O agente pesquisa e escreve o roteiro com
